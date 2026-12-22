@@ -19,12 +19,12 @@
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@workspace/biome-config": "workspace:*",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
-    "turbo": "^2.11.13",
+    "lint-staged": "^17.7.0",
+    "turbo": "^2.11.17",
     "typescript": "catalog:"
   },
   "packageManager": "pnpm@11.29.0",
